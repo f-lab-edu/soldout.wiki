@@ -9,10 +9,7 @@
 [상세설명](https://github.com/f-lab-edu/soldout/wiki/Use-Case)
 
 ## 📌 ERD
-[상세설명]()
 
 ## 📌 API 명세
-[상세설명]()
 
 ## 📌 Trouble Shooting
-[상세설명]()
