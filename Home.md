@@ -9,7 +9,7 @@
 - Docker
 
 ## 📌 ERD
-![soldout_v2](https://user-images.githubusercontent.com/77563468/171239632-9d777904-9969-492a-ba74-56c0b835bbe5.png)
+![soldout_v4 0](https://user-images.githubusercontent.com/77563468/171991435-de8ab75e-845f-4a3c-a3b7-90415e8aaa7f.png)
 
 ## 📌 Use Case
 [상세설명](https://github.com/f-lab-edu/soldout/wiki/Use-Case)
