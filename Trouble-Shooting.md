@@ -1,31 +1,26 @@
 ## 📌 핵심 트러블 슈팅
 - **Redis 활용 시 Scale Up vs Scale Out**
-    <details>
-      <summary>세부 내용</summary>
-    </details>
+<br>[상세설명]()
 
 ## 📌 기타 트러블 슈팅
-- **토큰 방식이 아닌 세션/쿠키 방식을 선택한 이유**
-    <details>
-      <summary>세부 내용</summary>
-    </details>
+- **로그인 인증 방식 선정** 
+<br>[상세설명](https://velog.io/@kimcno3/%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%9D%B8%EC%A6%9D-%EB%B0%A9%EC%8B%9D-%EC%84%A0%EC%A0%95)
+
+- **유연한 로그인 인증 방식 변경을 위한 설계**
+<br>[상세설명]()
+
 - **`HttpSession` 객체의 선언 방법에 따른 생성**
-    <details>
-      <summary>세부 내용</summary>
-    </details>
+<br>[상세설명]()
+
 - **로그인 검증 처리 로직을 구현한 방법 → `HadlerInterCeptor`를 선택 & `AOP`를 선택하지 않은 이유**
-    <details>
-      <summary>세부 내용</summary>
-    </details>
+<br>[상세설명]()
+
 - **레이어간 의존성 방향**
-    <details>
-      <summary>세부 내용</summary>
-    </details>
+<br>[상세설명]()
+
 - **예외처리에 대한 책임을 서비스 레이어에 둔 이유**
-    <details>
-      <summary>세부 내용</summary>
-    </details>
+<br>[상세설명]()
+
 - **`Mapper` 인터페이스를 직접 `service`에 주입시키지 않은 이유**
-    <details>
-      <summary>세부 내용</summary>
-    </details>
+<br>[상세설명]()
+
