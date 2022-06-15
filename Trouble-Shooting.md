@@ -35,3 +35,10 @@
   - mapper에 대한 의존성을 제거
   - 조회시마다 추가적인 db의 접속이 발생하기 때문에
 <br>[상세설명]()
+
+- EventPublisher & Listener 사용
+  - 이유 : 객체들 간의 책임 구분을 명확히 하기 위해
+  - 특히 order와 sale의 상태를 update하기 위한 메서드
+
+- @Captor 어노테이션 활용
+ - builder로 생성된 dto 객체의 생성 여부를 확인할 수 있음
