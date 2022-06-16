@@ -6,17 +6,11 @@
 - **로그인 인증 방식 선정** 
 <br>[상세설명](https://velog.io/@kimcno3/%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%9D%B8%EC%A6%9D-%EB%B0%A9%EC%8B%9D-%EC%84%A0%EC%A0%95)
 
-- **유연한 로그인 인증 방식 변경을 위한 설계**
-  - 전략패턴을 통해 유연한 변경이 가능하도록 구성
-  - httpSession을 DI하도록 설계를 변경
-  - 이것이 왜 가능한지 다음 글과 연결
-<br>[상세설명]()
-
-- **`HttpSession` 객체의 선언 방법에 따른 생성**
-<br>[상세설명]()
+- **유연한 로그인 인증 방식 변경 설계**
+<br>[상세설명](https://velog.io/@kimcno3/%EC%9C%A0%EC%97%B0%ED%95%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%9D%B8%EC%A6%9D-%EB%B0%A9%EC%8B%9D-%EB%B3%80%EA%B2%BD-%EC%84%A4%EA%B3%84)
 
 - **로그인 검증 처리 로직을 구현한 방법
-<br>[상세설명](https://velog.io/@kimcno3/%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B2%80%EC%A6%9D-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84#%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C)
+<br>[상세설명](https://velog.io/@kimcno3/%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B2%80%EC%A6%9D-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84)
 
 - **레이어간 의존성 방향**
   - 레이어드 아키텍쳐의 기본 컨셉
