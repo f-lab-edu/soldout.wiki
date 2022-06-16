@@ -1,5 +1,5 @@
 ## 📌 핵심 트러블 슈팅
-- **Redis 활용 시 Scale Up vs Scale Out**
+- **Redis 활용 시 Scale Up vs Scale Out(작성 예정)**
 <br>[상세설명]()
 
 ## 📌 기타 트러블 슈팅
