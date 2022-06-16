@@ -9,8 +9,11 @@
 - **유연한 로그인 인증 방식 변경 설계**
 <br>[상세설명](https://velog.io/@kimcno3/%EC%9C%A0%EC%97%B0%ED%95%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%9D%B8%EC%A6%9D-%EB%B0%A9%EC%8B%9D-%EB%B3%80%EA%B2%BD-%EC%84%A4%EA%B3%84)
 
-- **로그인 검증 처리 로직을 구현한 방법
+- **로그인 검증 처리 로직을 구현한 방법**
 <br>[상세설명](https://velog.io/@kimcno3/%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B2%80%EC%A6%9D-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84)
+
+***
+<미정리 내용>
 
 - **레이어간 의존성 방향**
   - 레이어드 아키텍쳐의 기본 컨셉
@@ -36,4 +39,4 @@
   - 특히 order와 sale의 상태를 update하기 위한 메서드
 
 - @Captor 어노테이션 활용
- - builder로 생성된 dto 객체의 생성 여부를 확인할 수 있음
+  - builder로 생성된 dto 객체의 생성 여부를 확인할 수 있음
