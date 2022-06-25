@@ -17,5 +17,5 @@
 
 ## 📌 API 명세(작성 예정)
 
-## 📌 Trouble Shooting(작성 예정)
+## 📌 Trouble Shooting
 [상세설명](https://github.com/f-lab-edu/soldout/wiki/Trouble-Shooting)
