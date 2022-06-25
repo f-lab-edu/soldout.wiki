@@ -9,14 +9,11 @@
 - **유연한 로그인 인증 방식 변경 설계**
 <br>[상세설명](https://velog.io/@kimcno3/%EC%9C%A0%EC%97%B0%ED%95%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%9D%B8%EC%A6%9D-%EB%B0%A9%EC%8B%9D-%EB%B3%80%EA%B2%BD-%EC%84%A4%EA%B3%84)
 
-- **레이어간 의존성 방향**(미작성)
-  - 레이어드 아키텍쳐의 기본 컨셉
-  - 안에서 밖으로 의존되는 구조는 좋지 않다.
-  - 클린 아키텍처(?)
+- **Layer 의존성 방향에 대한 고민**
+<br>[상세설명](https://velog.io/@kimcno3/Layer-%EC%9D%98%EC%A1%B4%EC%84%B1-%EB%B0%A9%ED%96%A5%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B3%A0%EB%AF%BC)
 
-- **예외처리에 대한 책임을 서비스 레이어에 둔 이유**(미작성)
-  - 비즈니스 로직에서 발생하는 예외이냐 아니냐
-  - 레이어드 아키텍처로 구성한 이유, 장점
+- **예외처리에 대한 책임을 서비스 레이어에 둔 이유**
+<br>[상세설명](https://velog.io/@kimcno3/%EC%98%88%EC%99%B8-%EC%B2%98%EB%A6%AC%EC%97%90-%EB%8C%80%ED%95%9C-%EC%B1%85%EC%9E%84-%ED%95%A0%EB%8B%B9%EC%9D%98-%EA%B3%A0%EB%AF%BC)
 
 - **로그인 검증 처리 로직을 구현한 방법**
 <br>[상세설명](https://velog.io/@kimcno3/%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B2%80%EC%A6%9D-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84)
