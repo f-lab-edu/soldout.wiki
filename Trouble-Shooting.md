@@ -30,5 +30,5 @@
 - **DB Replication(복제) 구현**
 <br>[상세설명](https://velog.io/@kimcno3/DB-Replication-%EC%A0%81%EC%9A%A9)
 
-- @Captor 어노테이션 활용(미작성)
-  - builder로 생성된 dto 객체의 생성 여부를 확인할 수 있음
+- @Captor 어노테이션 활용
+<br>[상세설명](https://velog.io/@kimcno3/Dto-%EA%B0%9D%EC%B2%B4%EC%97%90-%EB%8C%80%ED%95%9C-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%B0%A9%EB%B2%95)
