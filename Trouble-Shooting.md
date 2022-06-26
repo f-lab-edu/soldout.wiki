@@ -2,6 +2,10 @@
 - **Session 서버 확장에 대한 고민**
 <br>[상세설명](https://velog.io/@kimcno3/Session-%EC%84%9C%EB%B2%84-%ED%99%95%EC%9E%A5%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B3%A0%EB%AF%BC)
 
+- **외래키 사용 범위에 대한 기준**
+  - 참조 무결성 장/단점
+  - 데이터 모델링 이야기 p.195 참고
+
 ## 📌 기타 트러블 슈팅
 - **로그인 인증 방식 선정** 
 <br>[상세설명](https://velog.io/@kimcno3/%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%9D%B8%EC%A6%9D-%EB%B0%A9%EC%8B%9D-%EC%84%A0%EC%A0%95)
