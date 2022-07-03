@@ -4,9 +4,10 @@
 
 ## 📌 사용 기술 스택
 - Java / Spring Boot / Gradle
-- Mybatis / JPA(예정)
-- MySQL / Redis(예정)
+- Mybatis
+- MySQL / Redis
 - Docker
+- Elastic
 
 ## 📌 ERD
 ![soldout_v6 0](https://user-images.githubusercontent.com/77563468/173525187-12bd70f0-6211-44d1-a51a-7e032fdbdad9.png)
