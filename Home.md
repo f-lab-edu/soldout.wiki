@@ -14,9 +14,9 @@
 ![soldout_v6 0](https://user-images.githubusercontent.com/77563468/173525187-12bd70f0-6211-44d1-a51a-7e032fdbdad9.png)
 
 ## 📌 Use Case
-[상세설명](https://github.com/f-lab-edu/soldout/wiki/Use-Case)
+> 상세설명 페이지로 이동하기를 원하신다면 [링크](https://github.com/f-lab-edu/soldout/wiki/Use-Case)를 클릭하세요.
 
 ## 📌 Trouble Shooting
-[상세설명](https://github.com/f-lab-edu/soldout/wiki/Trouble-Shooting)
+> 상세설명 페이지로 이동하기를 원하신다면 [링크](https://github.com/f-lab-edu/soldout/wiki/Trouble-Shooting)를 클릭하세요.
 
 ## 📌 API 명세(작성 예정)
