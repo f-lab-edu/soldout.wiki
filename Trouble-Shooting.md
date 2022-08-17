@@ -5,7 +5,7 @@
 <br>
 
 **📌 Session을 구성하기 위한 저장소 플랫폼 선정**
-> 블로그 글로 이동을 원하시면 [링크](https://velog.io/@kimcno3/Session-%EC%84%9C%EB%B2%84-%ED%99%95%EC%9E%A5%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B3%A0%EB%AF%BC)를 클릭하세요.
+> 블로그 글로 이동을 원하시면 [링크](https://velog.io/@kimcno3/%EC%84%B8%EC%85%98%EC%9D%84-%EA%B5%AC%EC%84%B1%ED%95%98%EA%B8%B0-%EC%9C%84%ED%95%9C-%EC%A0%80%EC%9E%A5%EC%86%8C-%ED%94%8C%EB%9E%AB%ED%8F%BC-%EC%84%A0%EC%A0%95)를 클릭하세요.
 <br>
 
 **📌 외래키 사용 범위에 대한 기준(미작성)**
