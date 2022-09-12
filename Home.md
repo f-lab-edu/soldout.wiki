@@ -90,6 +90,9 @@
 **Elasticsearch 사용한 APM 환경 구성**(작성 예정)
 > 블로그 글로 이동을 원하시면 [링크]()를 클릭하세요.
  
+**변경을 최소화하는 데이터 모델링에 대한 고민**(작성 예정)
+> 블로그 글로 이동을 원하시면 [링크]()를 클릭하세요.
+ 
 
 **Flyway를 활용한 DB 스키마 버전 관리**
 > 블로그 글로 이동을 원하시면 [링크](https://github.com/kimcno3/resume/blob/main/portfolio/project2/troublesShooting/16_flyway.md)를 클릭하세요.
