@@ -87,8 +87,8 @@
 > 블로그 글로 이동을 원하시면 [링크](https://github.com/kimcno3/resume/blob/main/portfolio/project2/troublesShooting/4_ci.md)를 클릭하세요.
  
 
-**Elasticsearch 사용한 APM 환경 구성**(작성 예정)
-> 블로그 글로 이동을 원하시면 [링크]()를 클릭하세요.
+**Elasticsearch 사용한 APM 환경 구성**
+> 블로그 글로 이동을 원하시면 [링크](https://kimcno3.github.io/f-lab/2022/06/25/Elasticsearch-%EC%82%AC%EC%9A%A9%ED%95%9C-APM-%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%84%B1.html)를 클릭하세요.
  
 **변경을 최소화하는 데이터 모델링에 대한 고민**(작성 예정)
 > 블로그 글로 이동을 원하시면 [링크]()를 클릭하세요.
