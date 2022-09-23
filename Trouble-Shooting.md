@@ -1,4 +1,4 @@
-### 📌 핵심 트러블 슈팅
+### ☑️ 핵심 트러블 슈팅
 **서버 확장에 따른 session 구성 방법에 대한 고민**
 > ➡️ [상세설명](https://kimcno3.github.io/f-lab/2022/06/20/%EC%84%9C%EB%B2%84-%ED%99%95%EC%9E%A5%EC%97%90-%EB%94%B0%EB%A5%B8-session-%EA%B5%AC%EC%84%B1-%EB%B0%A9%EB%B2%95%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B3%A0%EB%AF%BC.html)
 
@@ -15,7 +15,7 @@
 > ➡️ [상세설명](https://kimcno3.github.io/f-lab/2022/07/08/JUnit5,-Mokito%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%ED%9A%A8%EC%9C%A8%EC%A0%81%EC%9D%B8-%EB%8B%A8%EC%9C%84-%ED%85%8C%EC%8A%A4%ED%8A%B8.html)
 
 
-### 📌 기타 트러블 슈팅
+### ☑️ 기타 트러블 슈팅
 **Github Actions를 활용한 CI 구성**
 > ➡️ [상세설명](https://kimcno3.github.io/f-lab/2022/06/24/Github-Actions%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-CI-%EA%B5%AC%EC%84%B1.html)
 
